@@ -11,6 +11,8 @@ export const metadata: Metadata = {
   description: "Your ProFlow dashboard with project overview and insights",
 };
 
+export const dynamic = "force-dynamic";
+
 export default function Dashboard() {
   return (
     <DashboardLayout>
